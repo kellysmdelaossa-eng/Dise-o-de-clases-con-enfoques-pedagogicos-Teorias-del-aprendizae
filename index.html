@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Presentación Interactiva</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #eef6f7;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 20px;
+    font-size: 22px;
+    color: #2a7f7f;
+    font-weight: bold;
+}
+
+/* BOTONES */
+.menu {
+    text-align: center;
+}
+
+.btn {
+    background: #bde0e0;
+    padding: 12px 18px;
+    margin: 8px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #90d4d4;
+    transform: scale(1.05);
+}
+
+/* SECCIONES */
+.section {
+    display: none;
+    padding: 20px;
+    animation: fade 0.5s ease;
+}
+
+.active {
+    display: block;
+}
+
+/* TARJETAS */
+.card {
+    background: white;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    white-space: pre-wrap;
+    animation: fade 0.5s ease;
+}
+
+/* ANIMACION */
+@keyframes fade {
+    from {opacity: 0; transform: translateY(15px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.submenu {
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+TEMA GENERAL: "Daily Routines" (Present Simple en Inglés) - Grado 11.
+</div>
+
+<div class="menu">
+<button class="btn" onclick="show('A')">Teoría A: Conectivismo</button>
+<button class="btn" onclick="show('B')">Teoría B: Constructivismo</button>
+<button class="btn" onclick="show('P')">Preguntas Orientadoras</button>
+</div>
+
+<!-- ======================= TEORIA A ======================= -->
+<div id="A" class="section">
+
+<div class="card">Competencia: Comprende y describe rutinas diarias en inglés (Presente Simple) interactuando con diferentes fuentes de información y participando activamente en redes virtuales de aprendizaje.</div>
+
+<div class="card">Objetivo de aprendizaje: Al finalizar la clase, el estudiante: • Reconoce el vocabulario de rutinas diarias interactuando con recursos digitales y multimedia. • Construye descripciones de su rutina compartiendo e intercambiando información con los nodos de su red (compañeros y plataformas).</div>
+
+<div class="card">Saberes previos: • Experiencias cotidianas propias sobre lo que hace a diario. • Reconocimiento visual de acciones cotidianas y manejo básico de plataformas web (foros, videos).</div>
+
+<div class="card">Justificación Conceptual A: El conectivismo es idóneo para la era digital porque el aprendizaje ocurre al crear conexiones entre distintos nodos o fuentes de información. Al enseñar las rutinas diarias en inglés bajo este enfoque, el estudiante interactúa colaborativamente en redes virtuales, seleccionando y procesando la información de la web para construir su propio conocimiento.</div>
+
+<div class="submenu">
+<button class="btn" onclick="toggle('a1')">Actividad 1</button>
+<button class="btn" onclick="toggle('a2')">Actividad 2</button>
+<button class="btn" onclick="toggle('a3')">Actividad 3</button>
+<button class="btn" onclick="toggle('ae1')">Evaluación 1</button>
+<button class="btn" onclick="toggle('ae2')">Evaluación 2</button>
+</div>
+
+<div id="a1" class="card" style="display:none;">Actividad 1 (Inicio - 10 min: Activación de redes previas): Descripción detallada de la actividad: El docente proyecta un video corto o vlog de YouTube de un adolescente anglohablante mostrando su mañana. Mientras lo ven, los estudiantes identifican verbalmente las rutinas que reconocen. El docente usa una pizarra digital para ir conectando en un mapa visual los aportes de los estudiantes con imágenes tomadas de la web. Indica el concepto usado: Se evidencia el concepto de Nodo. Cada estudiante, el video de YouTube y la pizarra actúan como nodos de información que alimentan el inicio de la clase.</div>
+
+<div id="a2" class="card" style="display:none;">Actividad 2 (Desarrollo - 35 min: Construcción en red): Descripción detallada de la actividad: En grupos de 4, los estudiantes ingresan a un muro interactivo (Padlet). Deben buscar en la web imágenes o GIFs (nodos externos) que representen 5 rutinas diarias y redactar la oración en inglés usando la tercera persona (ej. He brushes his teeth). Todos los grupos trabajan simultáneamente en el mismo tablero, pudiendo ver y aprender de cómo los otros grupos estructuran sus oraciones. Indica el concepto usado: Se evidencia el concepto de Conectividad. Los estudiantes construyen el aprendizaje al conectar activamente la información de la web con el trabajo de sus compañeros en un entorno digital colaborativo.</div>
+
+<div id="a3" class="card" style="display:none;">Actividad 3 (Cierre - 15 min: Socialización interactiva): Descripción detallada de la actividad: Cada grupo revisa el trabajo publicado por otro equipo en el muro interactivo. Deben leer las oraciones en inglés y dejar al menos dos comentarios digitales (feedbacks o correcciones amigables). El docente interviene para resaltar que aprendieron no solo de él, sino compartiendo ideas en la red. Indica el concepto usado: Se evidencia el concepto de Red. El aprendizaje se consolida al mantener y nutrir la red de conexiones creadas entre todos los participantes de la clase.</div>
+
+<div id="ae1" class="card" style="display:none;">Evaluación 1: Describe la forma de evaluar y su instrumento: Evaluación formativa y procedimental aplicada durante la Actividad 2. Se utilizará una lista de cotejo digital para verificar la participación activa de los estudiantes en la plataforma Padlet: se evaluará si el estudiante logró buscar, seleccionar y conectar imágenes/GIFs adecuados desde la web, y si la estructura gramatical de sus oraciones en tercera persona es comprensible. Por qué corresponde a la teoría: Corresponde al conectivismo porque evalúa la competencia fundamental del "saber dónde" y el "saber transformar". No se castiga el error de memoria, sino que se valora la habilidad del estudiante para navegar en la red, extraer información útil de otros nodos (la web) y conectarla exitosamente en un entorno colaborativo.</div>
+
+<div id="ae2" class="card" style="display:none;">Evaluación 2: Describe la forma de evaluar y su instrumento: Evaluación formativa basada en la interacción y socialización (aplicada en la Actividad 3). El instrumento será una rúbrica de trabajo en red que medirá la calidad, el respeto y la pertinencia de los comentarios o retroalimentaciones (feedbacks) que los estudiantes dejen en las publicaciones de sus compañeros dentro del muro interactivo. Por qué corresponde a la teoría: Se alinea con el conectivismo porque esta teoría sostiene que el conocimiento requiere ser alimentado y actualizado constantemente. Al evaluar los comentarios entre pares, se está valorando qué tanto el estudiante logró nutrir la red de aprendizaje, demostrando que el conocimiento no reside solo en él, sino en la conexión e interacción con los demás nodos (sus compañeros).</div>
+
+</div>
+
+<!-- ======================= TEORIA B ======================= -->
+<div id="B" class="section">
+
+<div class="card">Competencia: Construye el concepto y las reglas gramaticales de las rutinas diarias en inglés (Presente Simple), integrando sus experiencias cotidianas previas mediante la interacción social, el diálogo y la reflexión.</div>
+
+<div class="card">Objetivo de aprendizaje: Al finalizar la clase, el estudiante: • Comprende y estructura oraciones de rutinas diarias anclando el nuevo vocabulario a sus vivencias personales. • Aplica la regla gramatical de la tercera persona trabajando colaborativamente con un par (Zona de Desarrollo Próximo). • Reflexiona de manera consciente sobre su propio proceso de aprendizaje (Metacognición).</div>
+
+<div class="card">Saberes previos: • Experiencias cotidianas sobre lo que hacen desde que despiertan. • Conocimiento previo de verbos básicos de acción y pronombres personales en inglés.</div>
+
+<div class="card">Justificación Conceptual B: El constructivismo sostiene que el aprendizaje es un proceso activo en el que el estudiante construye significados a partir de su experiencia y su interacción con el contexto. Enseñar las rutinas diarias bajo este enfoque es ideal porque permite vincular el nuevo vocabulario directamente con sus vivencias, apoyándose en la interacción con sus pares y el andamiaje del docente para asimilar y acomodar la nueva información.</div>
+
+<div class="submenu">
+<button class="btn" onclick="toggle('b1')">Actividad 1</button>
+<button class="btn" onclick="toggle('b2')">Actividad 2</button>
+<button class="btn" onclick="toggle('b3')">Actividad 3</button>
+<button class="btn" onclick="toggle('be1')">Evaluación 1</button>
+<button class="btn" onclick="toggle('be2')">Evaluación 2</button>
+</div>
+
+<div id="b1" class="card" style="display:none;">Actividad 1 (Inicio - 10 min: Activación de saberes previos): Descripción detallada de la actividad: El docente organiza a los estudiantes en círculo y lanza una pregunta generadora: "¿Qué es lo primero que hacen ustedes desde que abren los ojos hasta que llegan al colegio?". Los alumnos expresan libremente sus rutinas en español o con las palabras que conozcan en inglés. El docente anota los verbos clave en el tablero para validar su experiencia. Indica el concepto usado: Se evidencia el concepto de Saberes Previos y Asimilación. El estudiante interpreta el nuevo tema anclándolo a su realidad inmediata y experiencias personales.</div>
+
+<div id="b2" class="card" style="display:none;">Actividad 2 (Desarrollo - 35 min: Construcción guiada y ZDP): Descripción detallada de la actividad: Los estudiantes se agrupan en parejas. Se entrevistan mutuamente sobre sus rutinas (ej. What time do you wake up?). Luego, juntos deben redactar un párrafo corto en inglés describiendo la rutina de su compañero, aplicando la regla de la tercera persona (He/She). El docente camina por el aula orientando a las parejas y haciendo preguntas guía sin darles la respuesta directa. Indica el concepto usado: Se evidencia el concepto de Zona de Desarrollo Próximo (ZDP). Al redactar, el estudiante avanza en su nivel de competencia apoyándose en la interacción con su par y el andamiaje (guía) del docente.</div>
+
+<div id="b3" class="card" style="display:none;">Actividad 3 (Cierre - 15 min: Metacognición): Descripción detallada de la actividad: Dos o tres parejas leen en voz alta la rutina de su compañero. Luego, el docente dirige una reflexión final preguntando: "¿Qué regla del inglés fue la más difícil de aplicar hoy? ¿Qué hicimos para poder entenderla?". Los estudiantes expresan verbalmente cómo resolvieron sus dudas trabajando juntos. Indica el concepto usado: Se evidencia el concepto de Metacognición. El estudiante toma consciencia de sus propios procesos, evaluando cómo logró construir el conocimiento y qué estrategias le funcionaron.</div>
+
+<div id="be1" class="card" style="display:none;">Evaluación 1: Describe la forma de evaluar y su instrumento: Evaluación formativa y de proceso (aplicada durante la Actividad 2 de entrevista y redacción). Se utilizará una rúbrica descriptiva mediante observación directa por parte del docente. Se evaluará el nivel de colaboración entre la pareja, cómo negocian los significados para armar las oraciones sobre la rutina del otro y el uso progresivo de la regla gramatical ('s). Por qué corresponde a la teoría: Corresponde al constructivismo porque evalúa el aprendizaje como un proceso de construcción social y no como un producto final aislado. Permite al docente observar cómo el estudiante avanza dentro de su Zona de Desarrollo Próximo (ZDP), logrando estructurar el idioma gracias al "andamiaje" o apoyo mutuo con su compañero y la guía del maestro.</div>
+
+<div id="be2" class="card" style="display:none;">Evaluación 2: Describe la forma de evaluar y su instrumento: Evaluación cualitativa y autorreflexiva (aplicada en la Actividad 3). El instrumento será un diario de aprendizaje corto o cuestionario de autorreflexión oral/escrito con preguntas abiertas orientadoras (ej. ¿Qué se me dificultó más al escribir la rutina de mi compañero? ¿Cómo logramos resolverlo juntos?). Por qué corresponde a la teoría: Es netamente constructivista porque promueve la metacognición. Evalúa la capacidad del estudiante para tomar conciencia de sus propios procesos mentales, invitándolo a reflexionar activamente sobre las estrategias que utilizó para asimilar y acomodar la nueva información gramatical, dándole autonomía y control sobre su aprendizaje.</div>
+
+</div>
+
+<!-- ======================= PREGUNTAS ======================= -->
+<div id="P" class="section">
+<div class="card">¿Cuáles son las diferencias y similitudes más notorias entre el rol del estudiante en su diseño Conectivista y en su diseño Constructivista?</div>
+<div class="card">¿Qué teoría resulta más ventajosa para enseñar el tema específico que escogieron y por qué? ¿Cuál es menos efectiva y por qué?</div>
+<div class="card">Si tuvieran que diseñar una clase híbrida usando elementos de ambas teorías, ¿qué actividad tomarían de la Teoría A y qué evaluación tomarían de la Teoría B para crear la propuesta más efectiva? Justifiquen su elección.</div>
+</div>
+
+<script>
+function show(id){
+    document.querySelectorAll(".section").forEach(s=>s.classList.remove("active"));
+    document.getElementById(id).classList.add("active");
+}
+
+function toggle(id){
+    let el = document.getElementById(id);
+    el.style.display = (el.style.display === "none") ? "block" : "none";
+}
+</script>
+
+</body>
+</html>
